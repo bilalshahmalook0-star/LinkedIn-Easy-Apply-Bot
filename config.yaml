@@ -1,19 +1,19 @@
-username: <username>
-password: <password>
-phone_number: <phone_number>
+username: <bilalshahmalook0-star>
+password: <787898Bsm%>
+phone_number: <0311-2664909>
 
 profile_path: '' #can be empty, will default to 'C:\Users\<user>\AppData\Local\Google\Chrome\User Data\Default'
 
 
 positions:
-- Software Engineer
+- Senior Taxation & Compliance Executive
 
 
 locations:
-- Michigan
+- Karachi
 - Remote
 
-salary: 60,000
+salary: 250,000
 rate: 25
 # --------- Optional Parameters -------
 uploads:
